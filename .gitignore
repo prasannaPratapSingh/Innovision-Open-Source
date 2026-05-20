@@ -31,7 +31,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
-.env
 
 # vercel
 .vercel
@@ -41,7 +40,6 @@ yarn-error.log*
 next-env.d.ts
 
 key.json
-.env.local
 .env*.local
 
 # Local documentation files (not to be pushed)
@@ -52,3 +50,4 @@ ISSUE_*_SUMMARY.md
 NEW_ISSUES_TO_CREATE.md
 MY_NEW_ISSUES.md
 CUSTOM_ISSUES.md
+config.bat
